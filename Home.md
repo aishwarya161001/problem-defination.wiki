@@ -1,4 +1,8 @@
-**need statement**:develop a game machine for a new mall.
-# Question and answers 
-question | answer |objective/constraint/function
---------|-------|-------
+# team 15
+## team members:
+NAME | ROLL NUMBERS
+----|----
+Sadhana | 1035
+Akhilesh| |1004
+Pramod|1032
+Aishwarya |1036

@@ -3,6 +3,6 @@
 NAME | ROLL NUMBERS
 ----|----
 Sadhana | 1035
-Akhilesh| |1004
-Pramod|1032
+Akhilesh |1004
+Pramod |1032
 Aishwarya |1036

@@ -1,8 +1,8 @@
 **need statement**:an upcoming mall needs a game machine develop a game machine following the given constraints .
 #1.1 Question and answers 
-question | answer |objective/constraint/function
-----------|----------|----------
-  what should the size of the machine be? | not more than 1 cubic meter| constraint
+|question | answer |objective/constraint/function|
+|----------|----------|----------|
+ | what should the size of the machine be? | not more than 1 cubic meter| constraint
   should the machine be fixed or portable?|portable |objective
   what are the feature you want it to have ?|* it should be fun * it should attract people|function
   how long should it work for?| 3 hours atleast |constraint 

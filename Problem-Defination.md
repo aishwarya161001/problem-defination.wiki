@@ -6,10 +6,10 @@
 |----------|----------|----------|
  | what should the size of the machine be? | not more than 1 cubic meter| constraint
   should the machine be fixed or portable?|portable |objective
-  what are the feature you want it to have ?|* it should be fun * it should attract people|function
+  what are the feature you want it to have ?|* it should be fun * it should attract people|objective
   how long should it work for?| 3 hours atleast |constraint 
   will it be kept indoor or outdoor?| indoor|
-  what is the budget ?||constraint
+  what is the budget ?| not mare than 3000|constraint
   who will be using it?|kids above the age of 7|constraint 
   should it give rewards or points | rewards |function
   how should it be controlled | by phone/remote |function

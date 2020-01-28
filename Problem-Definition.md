@@ -26,5 +26,19 @@
 |4. No. of attempts| three attempts per person
 |5. Materials to be used | the materials used should be light and shouldn't have lot of maintenance 
 
-# 
+# 1.3 Identifying Client's Objectives 
+|SI no.| Objectives|
+|------|-------|
+|1.|machine should be portable
+|2.| machine should be attractive
+|3.| machine should be user-friendly 
+|4.|it should be fun
+|5.|it should be automatic
+
+ _**Problem definition version 1.1**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly.
+
+# 1.4 Identify constraints 
+|SI no.| Objectives|
+|------|-------|
+
   

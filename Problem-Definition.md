@@ -1,8 +1,9 @@
-**need statement**:an upcoming mall needs a game machine develop a game machine following the given constraints .
+## Need Statement :
+An upcoming mall needs a game machine, develop a game machine following the given constraints .
 
 # 1.1 Question and answers 
 
-|question | answer |objective/constraint/function|
+|Question | Answer |objective/constraint/function|
 |----------|----------|----------|
  | what should the size of the machine be? | not more than 1 cubic meter| constraint
   should the machine be fixed or portable?|portable |objective
@@ -38,7 +39,31 @@
  _**Problem definition version 1.1**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly.
 
 # 1.4 Identify constraints 
-|SI no.| Objectives|
+|SI no.| Constraints|
 |------|-------|
+|1.|machine should be light 
+|2.|should not be more than one cubic meter 
+|3.|it should work continuously for 3 hrs
+|4.| the cost of the machine should be within 3000
+|5.| kids above the age of 7 should be able to use it 
 
-  
+ _**Problem definition version 1.2**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly. Machine must not exceed a volume of 1 cubic meter ,should work for 3 hours continuously ,overall cost shouldn't exceed 3000 and children around the age of 7 should also be able to use it .
+
+# 1.5 Establish Functions  
+|SI no.| Functions|
+|------|-------|
+|1.| it should provide the user with rewards 
+|2.| should indicate the start of the game 
+|3.|should indicate the end of the game 
+|4.|should count the no of attempts 
+|5.|user should be able to control it through his/her phone
+|6.|should be able to hold the objects 
+|7.|the claw is to be moved using an automatic car 
+|8.|should display time 
+|9.| it should dispense the objects 
+
+ _**Problem definition version 1.3**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly. Machine must not exceed a volume of 1 cubic meter ,should work for 3 hours continuously ,overall cost shouldn't exceed 3000 and children around the age of 7 should also be able to use it.Machine should indicate start and end of the game , should end the game after the specified no of attempts the claw should be able to hold and drop the objects.
+
+
+
+ 

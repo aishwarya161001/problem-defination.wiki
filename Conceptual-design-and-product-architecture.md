@@ -12,6 +12,7 @@
 |9.| it should dispense the objects 
 
 ## 2.2 Function tree 
+![](https://github.com/aishwarya161001/problem-defination/blob/master/function_tree.jpeg)
 
 ## 2.3 Function clustering 
 ### 2.3.1 subsystems identified 

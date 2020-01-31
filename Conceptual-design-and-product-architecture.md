@@ -12,6 +12,7 @@
 |9.| it should dispense the objects 
 
 ## 2.2 Function tree 
+
 ## 2.3 Function clustering 
 ### 2.3.1 subsystems identified 
       1. holding objects 

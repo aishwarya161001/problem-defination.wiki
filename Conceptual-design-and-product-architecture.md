@@ -15,6 +15,8 @@
 ![](https://github.com/aishwarya161001/problem-defination/blob/master/function_tree.jpeg)
 
 ## 2.3 Function clustering 
+![](https://github.com/aishwarya161001/problem-defination/blob/master/Screenshot%20(8).png)
+
 ### 2.3.1 subsystems identified 
       1. holding objects 
       2. dispensing objects 
